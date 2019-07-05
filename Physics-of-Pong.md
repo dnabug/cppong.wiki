@@ -1,0 +1,1 @@
+As the precise physics of the ping-pong ball and the paddle are crucial for user enjoyment, the motion of the ball has been carefully thought out in [this document](https://docs.google.com/document/d/1KG1bPplH3iMjCqPzgLAMQj775AK8zOPjGuzDpHpA-do/edit?usp=sharing).
